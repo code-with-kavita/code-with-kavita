@@ -23,3 +23,5 @@ I'm a coding enthusiast learning **Python** and **HTML/CSS** by building practic
 
 ### 📫 Connect & Collaborate
 - 💡 Open to beginner-friendly collaborations, feedback, and learning opportunities!
+### 🔥 Daily Coding Streak
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=code-with-kavita&theme=radical)](https://git.io/streak-stats)
