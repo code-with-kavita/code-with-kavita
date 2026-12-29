@@ -7,15 +7,15 @@ I'm a coding enthusiast learning **Python** and **HTML/CSS** by building practic
 ### 🛠️ Tech Stack & Tools
 
 **Languages & Web:**
-![Python](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 **Frameworks & Tools:**
-![Flask](https://shields.io)
-![Git](https://shields.io)
-![GitHub](https://shields.io)
+<img src="https://shields.io" />
+<img src="https://shields.io" />
+<img src="https://shields.io" />
 
 ---
 
@@ -27,4 +27,4 @@ I'm a coding enthusiast learning **Python** and **HTML/CSS** by building practic
 ---
 
 ### 📊 My GitHub Activity
-![Kavita's GitHub stats](https://vercel.app)
+<img src="https://vercel.app" />
