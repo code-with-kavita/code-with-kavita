@@ -6,25 +6,20 @@ I'm a coding enthusiast learning **Python** and **HTML/CSS** by building practic
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages & Web:**
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-
-**Frameworks & Tools:**
-<img src="https://shields.io" />
-<img src="https://shields.io" />
-<img src="https://shields.io" />
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | 🐍 Python • 🌐 HTML5 • 🎨 CSS3 • ⚡ JavaScript |
+| **Frameworks & Libraries** | 🌶️ Flask • 🎮 Pygame |
+| **Tools & Platforms** | 🐙 Git • 🐱 GitHub • 💻 VS Code |
 
 ---
 
 ### 🌱 What I'm Currently Working On
-- 🐍 Practicing Python logic and building small games/apps
-- 🌐 Exploring Flask & JavaScript for dynamic web development
-- 🧩 Solving daily coding challenges (Katas) to improve problem-solving
+- 🐍 Practicing Python logic and building interactive games & apps
+- 🌐 Exploring **Flask** & **JavaScript** for dynamic web development
+- 🧩 Solving daily coding challenges (Katas) to sharpen problem-solving
 
 ---
 
-### 📊 My GitHub Activity
-<img src="https://vercel.app" />
+### 📫 Connect & Collaborate
+- 💡 Open to beginner-friendly collaborations, feedback, and learning opportunities!
