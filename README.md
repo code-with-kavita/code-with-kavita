@@ -36,5 +36,5 @@ Currently, I'm exploring **Django**, **Flask**, **JavaScript**, and problem-solv
 - 💡 Open to beginner-friendly collaborations, feedback, and learning opportunities!
 
 ### 🔥 Daily Coding Streak
+[![GitHub Streak](https://vercel.app)](https://git.io/streak-stats)
 
-[![GitHub Streak](https://demolab.com)](https://git.io/streak-stats)
